@@ -52,3 +52,12 @@ img{
 .user-score,.computer-score{
     font-size: 3.5rem;
 }
+
+.msg{
+    text-align: center;
+    font-size: 1.3rem;
+    margin-top: 4rem;
+    background-color: yellow;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
